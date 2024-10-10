@@ -83,7 +83,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ## 2.3 Diagrama de Sequência – Inserir dinheiro
 
-> **Nota:** Substitua esta linha com a referência ao diagrama de sequência para o caso de uso "Inserir dinheiro" que será adicionado como imagem na pasta `doc` ou `img` no seu repositório.
+![Diagrama de Sequência - Inserir Dinheiro](https://github.com/Sinedrio/Source-Code-Inspection/blob/master/diagrama%20de%20seq%20-%20inserir%20dinheiro.png?raw=true)
 
 ## 2.4 Diagrama de Sequência – Solicitar bilhete
 
