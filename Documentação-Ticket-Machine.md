@@ -87,7 +87,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ## 2.4 Diagrama de Sequência – Solicitar bilhete
 
-> **Nota:** Substitua esta linha com a referência ao diagrama de sequência para o caso de uso "Solicitar bilhete" que será adicionado como imagem na pasta `doc` ou `img` no seu repositório.
+![Diagrama de Sequência - Solicitar bilhete](https://github.com/Sinedrio/Source-Code-Inspection/blob/master/Diagrama%20de%20seq%20-%20solicitar%20bilhete.png?raw=true)
 
 ## 2.5 Diagrama de Sequência – Solicitar troco
 
