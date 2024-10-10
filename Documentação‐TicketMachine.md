@@ -14,7 +14,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 1.2 Diagrama dos Casos de Uso
 
-> **Nota:** Substitua esta linha com a referência ao diagrama de casos de uso, que pode ser adicionado como imagem na pasta `doc` ou `img` no seu repositório.
+![Diagrama de Caso de Uso](https://github.com/Sinedrio/Source-Code-Inspection/blob/master/Diagrama%20caso%20de%20uso.png?raw=true)
 
 ### 1.3 Especificação dos Casos de Uso
 
