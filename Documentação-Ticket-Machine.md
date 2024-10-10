@@ -70,3 +70,27 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 |---------------|------------------|
 | 1. O Cliente solicita impressão do bilhete de transporte. | 2. O Sistema verifica o saldo e emite o bilhete. |
 |               | 3. O sistema informa o saldo atual. Caso de Uso é encer
+
+# 2. Projeto Orientado a Objetos
+
+## 2.1 Diagrama de Classes Principal
+
+> **Nota:** Substitua esta linha com a referência ao diagrama de classes principal que será adicionado como imagem na pasta `doc` ou `img` no seu repositório.
+
+## 2.2 Diagrama de Classes de Interação
+
+> **Nota:** Substitua esta linha com a referência ao diagrama de classes de interação que será adicionado como imagem na pasta `doc` ou `img` no seu repositório.
+
+## 2.3 Diagrama de Sequência – Inserir dinheiro
+
+> **Nota:** Substitua esta linha com a referência ao diagrama de sequência para o caso de uso "Inserir dinheiro" que será adicionado como imagem na pasta `doc` ou `img` no seu repositório.
+
+## 2.4 Diagrama de Sequência – Solicitar bilhete
+
+> **Nota:** Substitua esta linha com a referência ao diagrama de sequência para o caso de uso "Solicitar bilhete" que será adicionado como imagem na pasta `doc` ou `img` no seu repositório.
+
+## 2.5 Diagrama de Sequência – Solicitar troco
+
+> **Nota:** Substitua esta linha com a referência ao diagrama de sequência para o caso de uso "Solicitar troco" que será adicionado como imagem na pasta `doc` ou `img` no seu repositório.
+
+*É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.*
