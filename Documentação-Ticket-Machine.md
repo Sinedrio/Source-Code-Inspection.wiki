@@ -75,7 +75,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ## 2.1 Diagrama de Classes Principal
 
-> **Nota:** Substitua esta linha com a referência ao diagrama de classes principal que será adicionado como imagem na pasta `doc` ou `img` no seu repositório.
+![Diagrama de Classes Principal](https://github.com/Sinedrio/Source-Code-Inspection/blob/master/Diagrama%20de%20classes%20principal.png?raw=true)
 
 ## 2.2 Diagrama de Classes de Interação
 
