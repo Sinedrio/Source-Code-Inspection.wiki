@@ -79,7 +79,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ## 2.2 Diagrama de Classes de Interação
 
-> **Nota:** Substitua esta linha com a referência ao diagrama de classes de interação que será adicionado como imagem na pasta `doc` ou `img` no seu repositório.
+![Diagrama de Classes de Interação](https://github.com/Sinedrio/Source-Code-Inspection/blob/master/Diagrama%20de%20classes%20de%20intera%C3%A7%C3%A3o.png?raw=true)
 
 ## 2.3 Diagrama de Sequência – Inserir dinheiro
 
