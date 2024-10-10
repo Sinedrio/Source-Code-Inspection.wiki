@@ -91,6 +91,6 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ## 2.5 Diagrama de Sequência – Solicitar troco
 
-> **Nota:** Substitua esta linha com a referência ao diagrama de sequência para o caso de uso "Solicitar troco" que será adicionado como imagem na pasta `doc` ou `img` no seu repositório.
+![Diagrama de Sequência - Solicitar troco](https://github.com/Sinedrio/Source-Code-Inspection/blob/master/diagrama%20de%20seq%20-%20solicitar%20troco.png?raw=true)
 
 *É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.*
